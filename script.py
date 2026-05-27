@@ -26,10 +26,9 @@ def change_label():
 
 def choose_path():
     call = ('RunScript(script.skinshortcuts,'
-            'type=widgets'
-            '&showNone=False'
-            '&skinWidgetName={0}.name'
-            '&skinWidgetPath={0}.path)'.format(_id))
+            'type=skinstring'
+            '&skinLabel={0}.name'
+            '&skinPath={0}.path)'.format(_id))
     return call
 
 
