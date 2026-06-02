@@ -27,6 +27,8 @@ def change_label():
 def choose_path():
     call = ('RunScript(script.skinshortcuts,'
             'type=skinstring'
+            '&prop=TMDBHelper.IsSkinShortcut'
+            '&value=1'
             '&skinLabel={0}.name'
             '&skinPath={0}.path)'.format(_id))
     return call
